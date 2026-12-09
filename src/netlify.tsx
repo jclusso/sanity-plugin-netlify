@@ -20,9 +20,10 @@ import {
   ToastProvider,
   useToast,
 } from '@sanity/ui'
-import { FormField, useColorScheme } from 'sanity'
+import { useColorSchemeValue } from 'sanity'
 
 import DeployItem from './deploy-item'
+import { FormField } from './form-field'
 import { useClient } from './hook/useClient'
 import type { SanityDeploySchema } from './types'
 import deployIcon from './netlify-icon'
@@ -41,7 +42,7 @@ const NetlifyDeploy = () => {
   const WEBHOOK_TYPE = 'webhook_deploy'
   const WEBHOOK_QUERY = `*[_type == "${WEBHOOK_TYPE}"] | order(_createdAt)`
   const client = useClient()
-  const { scheme } = useColorScheme()
+  const scheme = useColorSchemeValue()
 
   const [isLoading, setIsLoading] = useState(true)
   const [isSubmitting, setIsSubmitting] = useState(false)
