@@ -2,7 +2,7 @@
   Netlify Deployment for Sanity
 </h3>
 <p align="center">
-  <strong>Trigger Netlify Deploy Hooks from your Sanity V3 Studio.</strong><br />
+  <strong>Trigger Netlify Deploy Hooks from your Sanity V6 or V7 Studio.</strong><br />
 ✨ LIVE status updates ✨ multiple deployments ✨ active polling ✨
 </p>
 
@@ -18,7 +18,7 @@ yarn add sanity-plugin-netlify
 npm i sanity-plugin-netlify
 ```
 
-> **Warning** <br />This is a **Sanity Studio V3** plugin. There is no V2 version.
+> **Warning** <br />This is a **Sanity Studio V6 and V7** plugin. There is no V2 version.
 
 <br />
 

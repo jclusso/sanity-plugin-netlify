@@ -31,9 +31,9 @@ import {
   useToast,
 } from '@sanity/ui'
 
-import { FormField } from 'sanity'
 import DeployHistory from './deploy-history'
 import DeployStatus from './deploy-status'
+import { FormField } from './form-field'
 import { useClient } from './hook/useClient'
 import type { SanityDeploySchema, StatusType } from './types'
 
